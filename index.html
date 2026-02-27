@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Health Literacy Toolkit - Empowering Healthcare Access for All</title>
+    <meta name="description"
+        content="Bridging the digital health divide through accessible, localized health literacy tools for rural, elderly, and underserved communities.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Language Toggle (Fixed) -->
+    <div class="language-toggle" id="languageToggle">
+        <button class="lang-btn active" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="hi">हिन्दी</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                    <path d="M20 5L35 15V25L20 35L5 25V15L20 5Z" fill="#0EA5E9" />
+                    <path
+                        d="M20 15C17.2386 15 15 17.2386 15 20C15 22.7614 17.2386 25 20 25C22.7614 25 25 22.7614 25 20C25 17.2386 22.7614 15 20 15Z"
+                        fill="white" />
+                </svg>
+                <span data-en="Digital Health Literacy Toolkit" data-hi="डिजिटल स्वास्थ्य साक्षरता">Digital Health
+                    Literacy Toolkit</span>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" data-en="Home" data-hi="होम">Home</a></li>
+                <li><a href="#problem" data-en="The Problem" data-hi="समस्या">The Problem</a></li>
+                <li><a href="#solution" data-en="Our Solution" data-hi="समाधान">Our Solution</a></li>
+                <li><a href="#tools" data-en="Tools" data-hi="उपकरण">Tools</a></li>
+                <li><a href="#learning" data-en="Learn" data-hi="सीखें">Learn</a></li>
+                <li><a href="#impact" data-en="Impact" data-hi="प्रभाव">Impact</a></li>
+                <li><a href="#ai-assistant" data-en="AI Assistant" data-hi="AI सहायक">AI Assistant</a></li>
+                <li><a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Floating AI Chat Button -->
+    <button class="floating-chat-btn" id="floatingChatBtn" onclick="openAIChat()">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span class="chat-badge" data-en="Ask AI" data-hi="AI से पूछें">Ask AI</span>
+    </button>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge" data-en="Empowering Communities Through Digital Health Literacy"
+                    data-hi="डिजिटल स्वास्थ्य साक्षरता के माध्यम से समुदायों को सशक्त बनाना">
+                    Empowering Communities Through Digital Health Literacy
+                </div>
+                <h1 data-en="Bridging the Healthcare Gap in the Digital Age"
+                    data-hi="डिजिटल युग में स्वास्थ्य देखभाल की खाई को पाटना">
+                    Bridging the Healthcare Gap in the <span class="highlight">Digital Age</span>
+                </h1>
+                <p data-en="An accessible, multilingual platform designed to empower rural communities, elderly citizens, and underserved populations with the digital skills needed to navigate modern healthcare."
+                    data-hi="ग्रामीण समुदायों, बुजुर्ग नागरिकों और वंचित आबादी को आधुनिक स्वास्थ्य सेवा के लिए आवश्यक डिजिटल कौशल से सशक्त बनाने के लिए डिज़ाइन किया गया एक सुलभ, बहुभाषी मंच।">
+                    An accessible, multilingual platform designed to empower rural communities, elderly citizens, and
+                    underserved populations with the digital skills needed to navigate modern healthcare.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('tools')" data-en="Start Learning"
+                        data-hi="सीखना शुरू करें">Start Learning</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('problem')" data-en="Learn More"
+                        data-hi="और जानें">Learn More</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">70%</div>
+                        <div class="stat-label" data-en="Digital Health Gap in Rural India"
+                            data-hi="ग्रामीण भारत में डिजिटल स्वास्थ्य अंतराल">Digital Health Gap in Rural India</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">500M+</div>
+                        <div class="stat-label" data-en="Potential Users" data-hi="संभावित उपयोगकर्ता">Potential Users
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">22+</div>
+                        <div class="stat-label" data-en="Languages Supported" data-hi="भाषाएँ समर्थित">Languages
+                            Supported</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <div class="card-icon">📱</div>
+                    <div class="card-text" data-en="Telemedicine Access" data-hi="टेलीमेडिसिन पहुंच">Telemedicine Access
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">🎓</div>
+                    <div class="card-text" data-en="Interactive Learning" data-hi="इंटरैक्टिव शिक्षा">Interactive
+                        Learning</div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon">🌍</div>
+                    <div class="card-text" data-en="Multilingual Support" data-hi="बहुभाषी समर्थन">Multilingual Support
+                    </div>
+                </div>
+                <div class="floating-card card-4">
+                    <div class="card-icon">🤖</div>
+                    <div class="card-text" data-en="AI-Powered Help" data-hi="एआई सहायता">AI-Powered Help</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="section problem-section" id="problem">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Understanding the Challenge" data-hi="चुनौती को समझना">Understanding
+                    the Challenge</span>
+                <h2 data-en="The Urgent Need for Digital Health Literacy"
+                    data-hi="डिजिटल स्वास्थ्य साक्षरता की तत्काल आवश्यकता">The Urgent Need for Digital Health Literacy
+                </h2>
+                <p data-en="In an increasingly digital world, access to healthcare is becoming intrinsically linked with digital literacy. Unfortunately, millions are being left behind."
+                    data-hi="तेजी से डिजिटल होती दुनिया में, स्वास्थ्य देखभाल तक पहुंच डिजिटल साक्षरता से जुड़ी हुई है। दुर्भाग्य से, लाखों लोग पीछे रह गए हैं।">
+                    In an increasingly digital world, access to healthcare is becoming intrinsically linked with digital
+                    literacy. Unfortunately, millions are being left behind.
+                </p>
+            </div>
+
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">🚫</div>
+                    <h3 data-en="Lack of Essential Skills" data-hi="आवश्यक कौशल की कमी">Lack of Essential Skills</h3>
+                    <p data-en="Large sections of the population lack fundamental skills to navigate digital health platforms, including mobile apps, telemedicine services, and patient portals. This creates a significant barrier to modern healthcare."
+                        data-hi="आबादी के बड़े हिस्से के पास डिजिटल स्वास्थ्य प्लेटफॉर्म को नेविगेट करने के लिए बुनियादी कौशल की कमी है, जिसमें मोबाइल ऐप, टेलीमेडिसिन सेवाएं और रोगी पोर्टल शामिल हैं।">
+                        Large sections of the population lack fundamental skills to navigate digital health platforms,
+                        including mobile apps, telemedicine services, and patient portals. This creates a significant
+                        barrier to modern healthcare.
+                    </p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">⚠️</div>
+                    <h3 data-en="Misinformation & Poor Self-Care" data-hi="गलत सूचना और खराब स्व-देखभाल">Misinformation
+                        & Poor Self-Care</h3>
+                    <p data-en="Low digital health literacy often leads to misinterpretation of crucial health information, resulting in poor self-care practices and reduced access to essential health services when they are most needed."
+                        data-hi="कम डिजिटल स्वास्थ्य साक्षरता अक्सर महत्वपूर्ण स्वास्थ्य जानकारी की गलत व्याख्या की ओर ले जाती है, जिसके परिणामस्वरूप खराब स्व-देखभाल प्रथाएं होती हैं।">
+                        Low digital health literacy often leads to misinterpretation of crucial health information,
+                        resulting in poor self-care practices and reduced access to essential health services when they
+                        are most needed.
+                    </p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-icon">🏘️</div>
+                    <h3 data-en="Rural & Underserved Communities" data-hi="ग्रामीण और वंचित समुदाय">Rural & Underserved
+                        Communities</h3>
+                    <p data-en="These communities face compounded challenges, including language barriers, limited digital proficiency, and a general lack of awareness regarding the availability and benefits of digital health resources."
+                        data-hi="इन समुदायों को भाषा बाधाओं, सीमित डिजिटल प्रवीणता, और डिजिटल स्वास्थ्य संसाधनों की उपलब्धता और लाभों के बारे में जागरूकता की कमी जैसी चुनौतियों का सामना करना पड़ता है।">
+                        These communities face compounded challenges, including language barriers, limited digital
+                        proficiency, and a general lack of awareness regarding the availability and benefits of digital
+                        health resources.
+                    </p>
+                </div>
+            </div>
+
+            <div class="covid-impact">
+                <div class="covid-content">
+                    <div class="covid-icon">🦠</div>
+                    <div class="covid-text">
+                        <h3 data-en="The Escalating Challenge Post-COVID-19" data-hi="COVID-19 के बाद बढ़ती चुनौती">The
+                            Escalating Challenge Post-COVID-19</h3>
+                        <p data-en="The COVID-19 pandemic dramatically accelerated the shift towards digital healthcare solutions. While this offered new avenues for care delivery, it also underscored the critical importance of digital health literacy. Our increasing dependency on these digital tools means that proficiency in their use is no longer a luxury but an essential requirement for equitable access to healthcare."
+                            data-hi="COVID-19 महामारी ने डिजिटल स्वास्थ्य समाधानों की ओर बदलाव को नाटकीय रूप से तेज कर दिया। हालांकि इसने देखभाल वितरण के लिए नए रास्ते प्रदान किए, इसने डिजिटल स्वास्थ्य साक्षरता के महत्वपूर्ण महत्व को भी रेखांकित किया।">
+                            The COVID-19 pandemic dramatically accelerated the shift towards digital healthcare
+                            solutions. While this offered new avenues for care delivery, it also underscored the
+                            critical importance of digital health literacy. Our increasing dependency on these digital
+                            tools means that proficiency in their use is no longer a luxury but an essential requirement
+                            for equitable access to healthcare.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="section solution-section" id="solution">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Our Approach" data-hi="हमारा दृष्टिकोण">Our Approach</span>
+                <h2 data-en="Introducing Our Digital Health Literacy Toolkit"
+                    data-hi="हमारी डिजिटल स्वास्थ्य साक्षरता टूलकिट का परिचय">Introducing Our Digital Health Literacy
+                    Toolkit</h2>
+                <p data-en="A comprehensive, accessible solution designed specifically for beginners and individuals with low digital literacy."
+                    data-hi="शुरुआती और कम डिजिटल साक्षरता वाले व्यक्तियों के लिए विशेष रूप से डिज़ाइन किया गया एक व्यापक, सुलभ समाधान।">
+                    A comprehensive, accessible solution designed specifically for beginners and individuals with low
+                    digital literacy.
+                </p>
+            </div>
+
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">✨</div>
+                    <h3 data-en="Beginner-Friendly Design" data-hi="शुरुआती-अनुकूल डिज़ाइन">Beginner-Friendly Design
+                    </h3>
+                    <p data-en="Intuitive interface designed for users with minimal technical experience. Large buttons, clear navigation, and simple language make learning accessible to everyone."
+                        data-hi="न्यूनतम तकनीकी अनुभव वाले उपयोगकर्ताओं के लिए डिज़ाइन किया गया सहज इंटरफ़ेस। बड़े बटन, स्पष्ट नेविगेशन और सरल भाषा सभी के लिए सीखने को सुलभ बनाती है।">
+                        Intuitive interface designed for users with minimal technical experience. Large buttons, clear
+                        navigation, and simple language make learning accessible to everyone.
+                    </p>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-icon">🌐</div>
+                    <h3 data-en="Localised Content" data-hi="स्थानीयकृत सामग्री">Localised Content</h3>
+                    <p data-en="Health information available in 22+ Indian languages with cultural context. Regional examples and locally relevant health scenarios for better understanding."
+                        data-hi="सांस्कृतिक संदर्भ के साथ 22+ भारतीय भाषाओं में उपलब्ध स्वास्थ्य जानकारी। बेहतर समझ के लिए क्षेत्रीय उदाहरण और स्थानीय रूप से प्रासंगिक स्वास्थ्य परिदृश्य।">
+                        Health information available in 22+ Indian languages with cultural context. Regional examples
+                        and locally relevant health scenarios for better understanding.
+                    </p>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-icon">📚</div>
+                    <h3 data-en="Step-by-Step Tutorials" data-hi="चरण-दर-चरण ट्यूटोरियल">Step-by-Step Tutorials</h3>
+                    <p data-en="Interactive guides on using telemedicine, understanding e-prescriptions, managing wearable data, booking appointments online, and accessing health records."
+                        data-hi="टेलीमेडिसिन का उपयोग करने, ई-प्रिस्क्रिप्शन को समझने, पहनने योग्य डेटा का प्रबंधन करने, ऑनलाइन अपॉइंटमेंट बुक करने और स्वास्थ्य रिकॉर्ड तक पहुंचने पर इंटरैक्टिव गाइड।">
+                        Interactive guides on using telemedicine, understanding e-prescriptions, managing wearable data,
+                        booking appointments online, and accessing health records.
+                    </p>
+                </div>
+
+                <div class="solution-card">
+                    <div class="solution-icon">🎤</div>
+                    <h3 data-en="Voice & Chat Support" data-hi="वॉयस और चैट सहायता">Voice & Chat Support</h3>
+                    <p data-en="Voice-based navigation for users who struggle with reading. AI-powered chatbot assistance available 24/7 to answer questions and guide users through processes."
+                        data-hi="पढ़ने में संघर्ष करने वाले उपयोगकर्ताओं के लिए वॉयस-आधारित नेविगेशन। सवालों के जवाब देने और उपयोगकर्ताओं को प्रक्रियाओं के माध्यम से मार्गदर्शन करने के लिए 24/7 उपलब्ध एआई-संचालित चैटबॉट सहायता।">
+                        Voice-based navigation for users who struggle with reading. AI-powered chatbot assistance
+                        available 24/7 to answer questions and guide users through processes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="features-showcase">
+                <h3 data-en="Engaging Features for Enhanced Learning" data-hi="बेहतर सीखने के लिए आकर्षक सुविधाएँ">
+                    Engaging Features for Enhanced Learning</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">🎮</div>
+                        <h4 data-en="Gamified Modules" data-hi="गेमिफाइड मॉड्यूल">Gamified Modules</h4>
+                        <p data-en="Interactive learning with rewards" data-hi="पुरस्कारों के साथ इंटरैक्टिव शिक्षा">
+                            Interactive learning with rewards</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📡</div>
+                        <h4 data-en="Offline Access" data-hi="ऑफ़लाइन पहुंच">Offline Access</h4>
+                        <p data-en="Learn without internet connection" data-hi="इंटरनेट कनेक्शन के बिना सीखें">Learn
+                            without internet connection</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🤖</div>
+                        <h4 data-en="AI Personalisation" data-hi="एआई वैयक्तिकरण">AI Personalisation</h4>
+                        <p data-en="Adaptive learning paths for each user"
+                            data-hi="प्रत्येक उपयोगकर्ता के लिए अनुकूली सीखने के मार्ग">Adaptive learning paths for each
+                            user</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📊</div>
+                        <h4 data-en="Community Dashboards" data-hi="सामुदायिक डैशबोर्ड">Community Dashboards</h4>
+                        <p data-en="Track collective progress and awareness"
+                            data-hi="सामूहिक प्रगति और जागरूकता को ट्रैक करें">Track collective progress and awareness
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Tools Section -->
+    <section class="section tools-section" id="tools">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Interactive Platform" data-hi="इंटरैक्टिव प्लेटफ़ॉर्म">Interactive
+                    Platform</span>
+                <h2 data-en="Digital Health Literacy Tools" data-hi="डिजिटल स्वास्थ्य साक्षरता उपकरण">Digital Health
+                    Literacy Tools</h2>
+                <p data-en="Explore our interactive tools designed to improve your digital health skills and awareness."
+                    data-hi="अपने डिजिटल स्वास्थ्य कौशल और जागरूकता में सुधार के लिए डिज़ाइन किए गए हमारे इंटरैक्टिव टूल का अन्वेषण करें।">
+                    Explore our interactive tools designed to improve your digital health skills and awareness.
+                </p>
+            </div>
+
+            <div class="tools-grid">
+                <!-- Health Literacy Assessment -->
+                <div class="tool-card">
+                    <div class="tool-header">
+                        <div class="tool-icon">📝</div>
+                        <h3 data-en="Digital Health Literacy Assessment" data-hi="डिजिटल स्वास्थ्य साक्षरता मूल्यांकन">
+                            Digital Health Literacy Assessment</h3>
+                    </div>
+                    <p data-en="Assess your current digital health literacy level and get personalized learning recommendations."
+                        data-hi="अपने वर्तमान डिजिटल स्वास्थ्य साक्षरता स्तर का आकलन करें और व्यक्तिगत सीखने की सिफारिशें प्राप्त करें।">
+                        Assess your current digital health literacy level and get personalized learning recommendations.
+                    </p>
+                    <button class="btn btn-tool" onclick="openAssessment()" data-en="Start Assessment"
+                        data-hi="मूल्यांकन शुरू करें">Start Assessment</button>
+                </div>
+
+                <!-- Symptom Awareness Checker -->
+                <div class="tool-card">
+                    <div class="tool-header">
+                        <div class="tool-icon">🩺</div>
+                        <h3 data-en="Health Awareness Checker" data-hi="स्वास्थ्य जागरूकता जाँचकर्ता">Health Awareness
+                            Checker</h3>
+                    </div>
+                    <p data-en="Learn about common health conditions and when to seek professional medical help."
+                        data-hi="सामान्य स्वास्थ्य स्थितियों के बारे में जानें और पेशेवर चिकित्सा सहायता कब लेनी चाहिए।">
+                        Learn about common health conditions and when to seek professional medical help.
+                    </p>
+                    <div class="disclaimer" data-en="⚠️ Not for medical diagnosis - educational purposes only"
+                        data-hi="⚠️ चिकित्सा निदान के लिए नहीं - केवल शैक्षिक उद्देश्यों के लिए">
+                        ⚠️ Not for medical diagnosis - educational purposes only
+                    </div>
+                    <button class="btn btn-tool" onclick="openSymptomChecker()" data-en="Learn More"
+                        data-hi="और जानें">Learn More</button>
+                </div>
+
+                <!-- Progress Tracker -->
+                <div class="tool-card">
+                    <div class="tool-header">
+                        <div class="tool-icon">📈</div>
+                        <h3 data-en="Learning Progress Tracker" data-hi="सीखने की प्रगति ट्रैकर">Learning Progress
+                            Tracker</h3>
+                    </div>
+                    <p data-en="Track your learning journey and celebrate milestones as you improve your digital health skills."
+                        data-hi="अपनी सीखने की यात्रा को ट्रैक करें और अपने डिजिटल स्वास्थ्य कौशल में सुधार करते समय मील के पत्थर का जश्न मनाएं।">
+                        Track your learning journey and celebrate milestones as you improve your digital health skills.
+                    </p>
+                    <button class="btn btn-tool" onclick="openProgressTracker()" data-en="View Progress"
+                        data-hi="प्रगति देखें">View Progress</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Modules Section -->
+    <section class="section learning-section" id="learning">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Educational Content" data-hi="शैक्षिक सामग्री">Educational
+                    Content</span>
+                <h2 data-en="Interactive Learning Modules" data-hi="इंटरैक्टिव शिक्षण मॉड्यूल">Interactive Learning
+                    Modules</h2>
+                <p data-en="Master digital health tools through our comprehensive, step-by-step learning modules."
+                    data-hi="हमारे व्यापक, चरण-दर-चरण शिक्षण मॉड्यूल के माध्यम से डिजिटल स्वास्थ्य उपकरणों में महारत हासिल करें।">
+                    Master digital health tools through our comprehensive, step-by-step learning modules.
+                </p>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" id="moduleSearch" placeholder="Search learning topics..."
+                    data-en-placeholder="Search learning topics..." data-hi-placeholder="शिक्षण विषयों को खोजें...">
+                <button onclick="searchModules()">🔍</button>
+            </div>
+
+            <div class="modules-grid" id="modulesGrid">
+                <div class="module-card" data-module="telemedicine">
+                    <div class="module-header">
+                        <span class="module-badge">Beginner</span>
+                        <span class="module-time">15 min</span>
+                    </div>
+                    <div class="module-icon">📱</div>
+                    <h3 data-en="Using Telemedicine Services" data-hi="टेलीमेडिसिन सेवाओं का उपयोग">Using Telemedicine
+                        Services</h3>
+                    <p data-en="Learn how to book online consultations, join video calls with doctors, and share medical reports digitally."
+                        data-hi="ऑनलाइन परामर्श बुक करना, डॉक्टरों के साथ वीडियो कॉल में शामिल होना और चिकित्सा रिपोर्ट को डिजिटल रूप से साझा करना सीखें।">
+                        Learn how to book online consultations, join video calls with doctors, and share medical reports
+                        digitally.
+                    </p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <span class="progress-text">Not Started</span>
+                    </div>
+                    <button class="btn btn-module" onclick="startModule('telemedicine')" data-en="Start Module"
+                        data-hi="मॉड्यूल शुरू करें">Start Module</button>
+                </div>
+
+                <div class="module-card" data-module="prescription">
+                    <div class="module-header">
+                        <span class="module-badge">Beginner</span>
+                        <span class="module-time">10 min</span>
+                    </div>
+                    <div class="module-icon">💊</div>
+                    <h3 data-en="Understanding E-Prescriptions" data-hi="ई-प्रिस्क्रिप्शन को समझना">Understanding
+                        E-Prescriptions</h3>
+                    <p data-en="Understand digital prescriptions, how to read them, verify authenticity, and use them at pharmacies."
+                        data-hi="डिजिटल प्रिस्क्रिप्शन को समझें, उन्हें कैसे पढ़ें, प्रामाणिकता को सत्यापित करें और फार्मेसियों में उनका उपयोग करें।">
+                        Understand digital prescriptions, how to read them, verify authenticity, and use them at
+                        pharmacies.
+                    </p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <span class="progress-text">Not Started</span>
+                    </div>
+                    <button class="btn btn-module" onclick="startModule('prescription')" data-en="Start Module"
+                        data-hi="मॉड्यूल शुरू करें">Start Module</button>
+                </div>
+
+                <div class="module-card" data-module="health-records">
+                    <div class="module-header">
+                        <span class="module-badge">Intermediate</span>
+                        <span class="module-time">20 min</span>
+                    </div>
+                    <div class="module-icon">📋</div>
+                    <h3 data-en="Managing Digital Health Records" data-hi="डिजिटल स्वास्थ्य रिकॉर्ड का प्रबंधन">Managing
+                        Digital Health Records</h3>
+                    <p data-en="Access, organize, and securely store your health records using ABDM (Ayushman Bharat Digital Mission) systems."
+                        data-hi="ABDM (आयुष्मान भारत डिजिटल मिशन) प्रणालियों का उपयोग करके अपने स्वास्थ्य रिकॉर्ड को एक्सेस करें, व्यवस्थित करें और सुरक्षित रूप से स्टोर करें।">
+                        Access, organize, and securely store your health records using ABDM (Ayushman Bharat Digital
+                        Mission) systems.
+                    </p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <span class="progress-text">Not Started</span>
+                    </div>
+                    <button class="btn btn-module" onclick="startModule('health-records')" data-en="Start Module"
+                        data-hi="मॉड्यूल शुरू करें">Start Module</button>
+                </div>
+
+                <div class="module-card" data-module="wearables">
+                    <div class="module-header">
+                        <span class="module-badge">Intermediate</span>
+                        <span class="module-time">15 min</span>
+                    </div>
+                    <div class="module-icon">⌚</div>
+                    <h3 data-en="Using Health Wearables & Apps" data-hi="स्वास्थ्य पहनने योग्य और ऐप्स का उपयोग">Using
+                        Health Wearables & Apps</h3>
+                    <p data-en="Learn to use fitness trackers, smartwatches, and health monitoring apps to track vitals and activity."
+                        data-hi="महत्वपूर्ण संकेतों और गतिविधि को ट्रैक करने के लिए फिटनेस ट्रैकर, स्मार्टवॉच और स्वास्थ्य निगरानी ऐप का उपयोग करना सीखें।">
+                        Learn to use fitness trackers, smartwatches, and health monitoring apps to track vitals and
+                        activity.
+                    </p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <span class="progress-text">Not Started</span>
+                    </div>
+                    <button class="btn btn-module" onclick="startModule('wearables')" data-en="Start Module"
+                        data-hi="मॉड्यूल शुरू करें">Start Module</button>
+                </div>
+
+                <div class="module-card" data-module="appointments">
+                    <div class="module-header">
+                        <span class="module-badge">Beginner</span>
+                        <span class="module-time">12 min</span>
+                    </div>
+                    <div class="module-icon">📅</div>
+                    <h3 data-en="Booking Online Appointments" data-hi="ऑनलाइन अपॉइंटमेंट बुकिंग">Booking Online
+                        Appointments</h3>
+                    <p data-en="Master the process of booking, rescheduling, and managing doctor appointments through digital platforms."
+                        data-hi="डिजिटल प्लेटफॉर्म के माध्यम से डॉक्टर की नियुक्तियों को बुक करने, पुनर्निर्धारित करने और प्रबंधित करने की प्रक्रिया में महारत हासिल करें।">
+                        Master the process of booking, rescheduling, and managing doctor appointments through digital
+                        platforms.
+                    </p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <span class="progress-text">Not Started</span>
+                    </div>
+                    <button class="btn btn-module" onclick="startModule('appointments')" data-en="Start Module"
+                        data-hi="मॉड्यूल शुरू करें">Start Module</button>
+                </div>
+
+                <div class="module-card" data-module="misinformation">
+                    <div class="module-header">
+                        <span class="module-badge">Advanced</span>
+                        <span class="module-time">18 min</span>
+                    </div>
+                    <div class="module-icon">🛡️</div>
+                    <h3 data-en="Identifying Health Misinformation" data-hi="स्वास्थ्य गलत सूचना की पहचान">Identifying
+                        Health Misinformation</h3>
+                    <p data-en="Develop critical skills to identify false health information, verify sources, and make informed health decisions."
+                        data-hi="झूठी स्वास्थ्य जानकारी की पहचान करने, स्रोतों को सत्यापित करने और सूचित स्वास्थ्य निर्णय लेने के लिए महत्वपूर्ण कौशल विकसित करें।">
+                        Develop critical skills to identify false health information, verify sources, and make informed
+                        health decisions.
+                    </p>
+                    <div class="module-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <span class="progress-text">Not Started</span>
+                    </div>
+                    <button class="btn btn-module" onclick="startModule('misinformation')" data-en="Start Module"
+                        data-hi="मॉड्यूल शुरू करें">Start Module</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="section impact-section" id="impact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Measurable Outcomes" data-hi="मापने योग्य परिणाम">Measurable
+                    Outcomes</span>
+                <h2 data-en="Envisaged Impact & Benefits" data-hi="परिकल्पित प्रभाव और लाभ">Envisaged Impact & Benefits
+                </h2>
+                <p data-en="Our Digital Health Literacy Toolkit promises transformative impact on public health outcomes across India."
+                    data-hi="हमारी डिजिटल स्वास्थ्य साक्षरता टूलकिट पूरे भारत में सार्वजनिक स्वास्थ्य परिणामों पर परिवर्तनकारी प्रभाव का वादा करती है।">
+                    Our Digital Health Literacy Toolkit promises transformative impact on public health outcomes across
+                    India.
+                </p>
+            </div>
+
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-icon">💪</div>
+                    <h3 data-en="Increased Confidence" data-hi="बढ़ा हुआ आत्मविश्वास">Increased Confidence</h3>
+                    <p data-en="Users gain confidence in using digital health platforms, reducing anxiety and hesitation when accessing healthcare services."
+                        data-hi="उपयोगकर्ता डिजिटल स्वास्थ्य प्लेटफॉर्म का उपयोग करने में आत्मविश्वास प्राप्त करते हैं, स्वास्थ्य सेवाओं तक पहुंचने पर चिंता और हिचकिचाहट को कम करते हैं।">
+                        Users gain confidence in using digital health platforms, reducing anxiety and hesitation when
+                        accessing healthcare services.
+                    </p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-icon">🚀</div>
+                    <h3 data-en="Improved Access" data-hi="बेहतर पहुंच">Improved Access</h3>
+                    <p data-en="Enhanced access to telemedicine, online consultations, and e-health services, particularly for underserved populations in rural areas."
+                        data-hi="टेलीमेडिसिन, ऑनलाइन परामर्श और ई-स्वास्थ्य सेवाओं तक बेहतर पहुंच, विशेष रूप से ग्रामीण क्षेत्रों में वंचित आबादी के लिए।">
+                        Enhanced access to telemedicine, online consultations, and e-health services, particularly for
+                        underserved populations in rural areas.
+                    </p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-icon">✅</div>
+                    <h3 data-en="Reduced Misinformation" data-hi="कम गलत सूचना">Reduced Misinformation</h3>
+                    <p data-en="Significant reduction in health misinformation and unsafe self-medication practices through verified, credible health education."
+                        data-hi="सत्यापित, विश्वसनीय स्वास्थ्य शिक्षा के माध्यम से स्वास्थ्य गलत सूचना और असुरक्षित स्व-चिकित्सा प्रथाओं में महत्वपूर्ण कमी।">
+                        Significant reduction in health misinformation and unsafe self-medication practices through
+                        verified, credible health education.
+                    </p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-icon">👥</div>
+                    <h3 data-en="Patient Empowerment" data-hi="रोगी सशक्तिकरण">Patient Empowerment</h3>
+                    <p data-en="Patients empowered to track health records, understand medical advice, and actively participate in their healthcare journey."
+                        data-hi="रोगी स्वास्थ्य रिकॉर्ड को ट्रैक करने, चिकित्सा सलाह को समझने और अपनी स्वास्थ्य देखभाल यात्रा में सक्रिय रूप से भाग लेने के लिए सशक्त हैं।">
+                        Patients empowered to track health records, understand medical advice, and actively participate
+                        in their healthcare journey.
+                    </p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-icon">🇮🇳</div>
+                    <h3 data-en="ABDM Alignment" data-hi="ABDM संरेखण">ABDM Alignment</h3>
+                    <p data-en="Direct support for India's Ayushman Bharat Digital Mission, promoting nationwide digital healthcare adoption and integration."
+                        data-hi="भारत के आयुष्मान भारत डिजिटल मिशन के लिए प्रत्यक्ष समर्थन, राष्ट्रव्यापी डिजिटल स्वास्थ्य सेवा अपनाने और एकीकरण को बढ़ावा देना।">
+                        Direct support for India's Ayushman Bharat Digital Mission, promoting nationwide digital
+                        healthcare adoption and integration.
+                    </p>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-icon">⚖️</div>
+                    <h3 data-en="Equitable Access" data-hi="समान पहुंच">Equitable Access</h3>
+                    <p data-en="Promotes equitable healthcare access and effectively bridges the digital divide between urban and rural populations."
+                        data-hi="समान स्वास्थ्य देखभाल पहुंच को बढ़ावा देता है और शहरी और ग्रामीण आबादी के बीच डिजिटल विभाजन को प्रभावी ढंग से पाटता है।">
+                        Promotes equitable healthcare access and effectively bridges the digital divide between urban
+                        and rural populations.
+                    </p>
+                </div>
+            </div>
+
+            <div class="abdm-section">
+                <div class="abdm-content">
+                    <div class="abdm-logo">
+                        <div class="abdm-icon">🏥</div>
+                    </div>
+                    <div class="abdm-text">
+                        <h3 data-en="Supporting India's Digital Health Mission"
+                            data-hi="भारत के डिजिटल स्वास्थ्य मिशन का समर्थन">Supporting India's Digital Health Mission
+                        </h3>
+                        <p data-en="Our toolkit aligns perfectly with the Ayushman Bharat Digital Mission (ABDM), helping millions of Indians create their health IDs, access digital health records, and utilize government health schemes effectively. Together, we're building a digitally empowered healthcare ecosystem."
+                            data-hi="हमारी टूलकिट आयुष्मान भारत डिजिटल मिशन (ABDM) के साथ पूरी तरह से संरेखित होती है, लाखों भारतीयों को उनके स्वास्थ्य आईडी बनाने, डिजिटल स्वास्थ्य रिकॉर्ड तक पहुंचने और सरकारी स्वास्थ्य योजनाओं का प्रभावी ढंग से उपयोग करने में मदद करती है।">
+                            Our toolkit aligns perfectly with the Ayushman Bharat Digital Mission (ABDM), helping
+                            millions of Indians create their health IDs, access digital health records, and utilize
+                            government health schemes effectively. Together, we're building a digitally empowered
+                            healthcare ecosystem.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Assistant Section -->
+    <section class="section ai-section" id="ai-assistant">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Intelligent Health Education"
+                    data-hi="बुद्धिमान स्वास्थ्य शिक्षा">Intelligent Health Education</span>
+                <h2 data-en="AI-Powered Health Literacy Tools" data-hi="AI-संचालित स्वास्थ्य साक्षरता उपकरण">AI-Powered
+                    Health Literacy Tools</h2>
+                <p data-en="Get personalized health education assistance powered by intelligent algorithms. Learn about symptoms, medicines, and medical terms in simple language."
+                    data-hi="बुद्धिमान एल्गोरिदम द्वारा संचालित व्यक्तिगत स्वास्थ्य शिक्षा सहायता प्राप्त करें। सरल भाषा में लक्षणों, दवाओं और चिकित्सा शब्दों के बारे में जानें।">
+                    Get personalized health education assistance powered by intelligent algorithms. Learn about
+                    symptoms, medicines, and medical terms in simple language.
+                </p>
+                <div class="ai-disclaimer">
+                    ⚠️ <span
+                        data-en="This tool provides educational guidance only and is not a medical diagnosis. Always consult qualified healthcare professionals for medical advice."
+                        data-hi="यह उपकरण केवल शैक्षिक मार्गदर्शन प्रदान करता है और चिकित्सा निदान नहीं है। चिकित्सा सलाह के लिए हमेशा योग्य स्वास्थ्य पेशेवरों से परामर्श करें।">
+                        This tool provides educational guidance only and is not a medical diagnosis. Always consult
+                        qualified healthcare professionals for medical advice.
+                    </span>
+                </div>
+            </div>
+
+            <div class="ai-tools-grid">
+                <!-- AI Chat Assistant -->
+                <div class="ai-tool-card">
+                    <div class="ai-tool-icon">💬</div>
+                    <h3 data-en="Health Chat Assistant" data-hi="स्वास्थ्य चैट सहायक">Health Chat Assistant</h3>
+                    <p data-en="Ask questions about health terms, symptoms, and general wellness. Get instant, easy-to-understand answers in your language."
+                        data-hi="स्वास्थ्य शब्दों, लक्षणों और सामान्य कल्याण के बारे में प्रश्न पूछें। अपनी भाषा में तत्काल, समझने में आसान उत्तर प्राप्त करें।">
+                        Ask questions about health terms, symptoms, and general wellness. Get instant,
+                        easy-to-understand answers in your language.
+                    </p>
+                    <button class="btn btn-ai" onclick="openAIChat()" data-en="Start Chatting"
+                        data-hi="चैट शुरू करें">Start Chatting</button>
+                </div>
+
+                <!-- Symptom Guidance -->
+                <div class="ai-tool-card">
+                    <div class="ai-tool-icon">🩺</div>
+                    <h3 data-en="Smart Symptom Guidance" data-hi="स्मार्ट लक्षण मार्गदर्शन">Smart Symptom Guidance</h3>
+                    <p data-en="Answer a few simple questions about your symptoms and get guidance on urgency level, which specialist to consult, and home care tips."
+                        data-hi="अपने लक्षणों के बारे में कुछ सरल प्रश्नों के उत्तर दें और तात्कालिकता स्तर, किस विशेषज्ञ से परामर्श लें, और घरेलू देखभाल युक्तियों पर मार्गदर्शन प्राप्त करें।">
+                        Answer a few simple questions about your symptoms and get guidance on urgency level, which
+                        specialist to consult, and home care tips.
+                    </p>
+                    <button class="btn btn-ai" onclick="openSymptomGuidance()" data-en="Check Symptoms"
+                        data-hi="लक्षणों की जांच करें">Check Symptoms</button>
+                </div>
+
+                <!-- Prescription Explainer -->
+                <div class="ai-tool-card">
+                    <div class="ai-tool-icon">💊</div>
+                    <h3 data-en="Prescription Explainer" data-hi="प्रिस्क्रिप्शन व्याख्याकार">Prescription Explainer
+                    </h3>
+                    <p data-en="Enter a medicine name and learn what it's used for, when to take it, and important precautions in simple language."
+                        data-hi="दवा का नाम दर्ज करें और सीखें कि इसका उपयोग किस लिए किया जाता है, इसे कब लेना है, और सरल भाषा में महत्वपूर्ण सावधानियां।">
+                        Enter a medicine name and learn what it's used for, when to take it, and important precautions
+                        in simple language.
+                    </p>
+                    <button class="btn btn-ai" onclick="openPrescriptionExplainer()" data-en="Explain Medicine"
+                        data-hi="दवा समझाएं">Explain Medicine</button>
+                </div>
+
+                <!-- Medical Term Translator -->
+                <div class="ai-tool-card">
+                    <div class="ai-tool-icon">📚</div>
+                    <h3 data-en="Medical Term Translator" data-hi="चिकित्सा शब्द अनुवादक">Medical Term Translator</h3>
+                    <p data-en="Understand complex medical terms in simple Hindi and English. Break down medical jargon into easy language anyone can understand."
+                        data-hi="जटिल चिकित्सा शब्दों को सरल हिंदी और अंग्रेजी में समझें। चिकित्सा शब्दजाल को आसान भाषा में तोड़ें जो कोई भी समझ सकता है।">
+                        Understand complex medical terms in simple Hindi and English. Break down medical jargon into
+                        easy language anyone can understand.
+                    </p>
+                    <button class="btn btn-ai" onclick="openMedicalTermTranslator()" data-en="Translate Terms"
+                        data-hi="शब्द अनुवाद करें">Translate Terms</button>
+                </div>
+
+                <!-- Preventive Tips Generator -->
+                <div class="ai-tool-card">
+                    <div class="ai-tool-icon">🌟</div>
+                    <h3 data-en="Daily Health Tips" data-hi="दैनिक स्वास्थ्य युक्तियाँ">Daily Health Tips</h3>
+                    <p data-en="Get personalized preventive health tips based on season, age group, and common health concerns. New advice every day."
+                        data-hi="मौसम, आयु समूह और सामान्य स्वास्थ्य चिंताओं के आधार पर व्यक्तिगत निवारक स्वास्थ्य युक्तियाँ प्राप्त करें। हर दिन नई सलाह।">
+                        Get personalized preventive health tips based on season, age group, and common health concerns.
+                        New advice every day.
+                    </p>
+                    <button class="btn btn-ai" onclick="openHealthTips()" data-en="Get Today's Tip"
+                        data-hi="आज की युक्ति प्राप्त करें">Get Today's Tip</button>
+                </div>
+
+                <!-- Doctor Recommendation -->
+                <div class="ai-tool-card">
+                    <div class="ai-tool-icon">👨‍⚕️</div>
+                    <h3 data-en="Which Doctor to Consult" data-hi="किस डॉक्टर से परामर्श लें">Which Doctor to Consult
+                    </h3>
+                    <p data-en="Not sure which specialist to see? Describe your health concern and get recommendations on the right type of doctor to consult."
+                        data-hi="यकीन नहीं है कि किस विशेषज्ञ से मिलें? अपनी स्वास्थ्य चिंता का वर्णन करें और परामर्श के लिए सही प्रकार के डॉक्टर पर सिफारिशें प्राप्त करें।">
+                        Not sure which specialist to see? Describe your health concern and get recommendations on the
+                        right type of doctor to consult.
+                    </p>
+                    <button class="btn btn-ai" onclick="openDoctorRecommendation()" data-en="Find Specialist"
+                        data-hi="विशेषज्ञ खोजें">Find Specialist</button>
+                </div>
+            </div>
+
+            <div class="ai-features-showcase">
+                <h3 data-en="How Our AI Assistant Helps You" data-hi="हमारा AI सहायक आपकी कैसे मदद करता है">How Our AI
+                    Assistant Helps You</h3>
+                <div class="ai-features-list">
+                    <div class="ai-feature-item">
+                        <div class="feature-check">✓</div>
+                        <div>
+                            <strong data-en="24/7 Availability" data-hi="24/7 उपलब्धता">24/7 Availability</strong>
+                            <p data-en="Get health education anytime, anywhere"
+                                data-hi="कभी भी, कहीं भी स्वास्थ्य शिक्षा प्राप्त करें">Get health education anytime,
+                                anywhere</p>
+                        </div>
+                    </div>
+                    <div class="ai-feature-item">
+                        <div class="feature-check">✓</div>
+                        <div>
+                            <strong data-en="Simple Language" data-hi="सरल भाषा">Simple Language</strong>
+                            <p data-en="Complex medical terms explained in easy words"
+                                data-hi="आसान शब्दों में जटिल चिकित्सा शब्द समझाए गए">Complex medical terms explained in
+                                easy words</p>
+                        </div>
+                    </div>
+                    <div class="ai-feature-item">
+                        <div class="feature-check">✓</div>
+                        <div>
+                            <strong data-en="Personalized Guidance" data-hi="व्यक्तिगत मार्गदर्शन">Personalized
+                                Guidance</strong>
+                            <p data-en="Advice tailored to your age, location, and concerns"
+                                data-hi="आपकी उम्र, स्थान और चिंताओं के अनुरूप सलाह">Advice tailored to your age,
+                                location, and concerns</p>
+                        </div>
+                    </div>
+                    <div class="ai-feature-item">
+                        <div class="feature-check">✓</div>
+                        <div>
+                            <strong data-en="Privacy Protected" data-hi="गोपनीयता संरक्षित">Privacy Protected</strong>
+                            <p data-en="Your health questions remain confidential"
+                                data-hi="आपके स्वास्थ्य प्रश्न गोपनीय रहते हैं">Your health questions remain
+                                confidential</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Strategy -->
+    <section class="section tech-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Technology Stack" data-hi="प्रौद्योगिकी स्टैक">Technology
+                    Stack</span>
+                <h2 data-en="Robust Technical Architecture" data-hi="मजबूत तकनीकी वास्तुकला">Robust Technical
+                    Architecture</h2>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h3>🎨 Frontend</h3>
+                    <p>React/Flutter for cross-platform mobile and web access with responsive, accessible UI</p>
+                </div>
+                <div class="tech-card">
+                    <h3>⚙️ Backend</h3>
+                    <p>Node.js/Python with REST APIs for efficient content delivery and scalable architecture</p>
+                </div>
+                <div class="tech-card">
+                    <h3>💾 Database</h3>
+                    <p>Cloud-hosted Firebase/MongoDB ensuring scalability, reliability, and real-time sync</p>
+                </div>
+                <div class="tech-card">
+                    <h3>🤖 AI Integration</h3>
+                    <p>NLP chatbot with multilingual support and adaptive content recommendation models</p>
+                </div>
+                <div class="tech-card">
+                    <h3>🔒 Security</h3>
+                    <p>Encrypted data storage, role-based authentication, HIPAA-compliant privacy standards</p>
+                </div>
+                <div class="tech-card">
+                    <h3>📱 Accessibility</h3>
+                    <p>Voice navigation, screen reader support, offline functionality for low-connectivity areas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Get In Touch" data-hi="संपर्क में रहें">Get In Touch</span>
+                <h2 data-en="Join Our Mission" data-hi="हमारे मिशन में शामिल हों">Join Our Mission</h2>
+                <p data-en="Partner with us to bring digital health literacy to every corner of India."
+                    data-hi="भारत के हर कोने में डिजिटल स्वास्थ्य साक्षरता लाने के लिए हमारे साथ साझेदारी करें।">
+                    Partner with us to bring digital health literacy to every corner of India.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label data-en="Full Name" data-hi="पूरा नाम">Full Name</label>
+                            <input type="text" id="name" required placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label data-en="Email Address" data-hi="ईमेल पता">Email Address</label>
+                            <input type="email" id="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label data-en="Organization" data-hi="संगठन">Organization</label>
+                            <input type="text" id="organization" placeholder="Your organization (optional)">
+                        </div>
+                        <div class="form-group">
+                            <label data-en="Interest Area" data-hi="रुचि का क्षेत्र">Interest Area</label>
+                            <select id="interest">
+                                <option value="partnership">Partnership Opportunities</option>
+                                <option value="funding">Funding & Investment</option>
+                                <option value="implementation">Implementation Support</option>
+                                <option value="research">Research Collaboration</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-en="Message" data-hi="संदेश">Message</label>
+                            <textarea id="message" rows="4" placeholder="Tell us about your interest..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" data-en="Send Message" data-hi="संदेश भेजें">Send
+                            Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <h3 data-en="Email Us" data-hi="हमें ईमेल करें">Email Us</h3>
+                        <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                                data-cfemail="4c2f2322382d2f380c28252b25382d2024292d203824202538293e2d2f3562233e2b">[email&#160;protected]</a>
+                        </p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🤝</div>
+                        <h3 data-en="Partnership Opportunities" data-hi="साझेदारी के अवसर">Partnership Opportunities
+                        </h3>
+                        <p data-en="We welcome collaborations with NGOs, healthcare providers, government agencies, and CSR initiatives."
+                            data-hi="हम एनजीओ, स्वास्थ्य सेवा प्रदाताओं, सरकारी एजेंसियों और सीएसआर पहलों के साथ सहयोग का स्वागत करते हैं।">
+                            We welcome collaborations with NGOs, healthcare providers, government agencies, and CSR
+                            initiatives.
+                        </p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">💡</div>
+                        <h3 data-en="Funding & Support" data-hi="वित्त पोषण और समर्थन">Funding & Support</h3>
+                        <p data-en="Support our mission through CSR programs, grants, or direct investment in digital health equity."
+                            data-hi="सीएसआर कार्यक्रमों, अनुदान, या डिजिटल स्वास्थ्य इक्विटी में प्रत्यक्ष निवेश के माध्यम से हमारे मिशन का समर्थन करें।">
+                            Support our mission through CSR programs, grants, or direct investment in digital health
+                            equity.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="team-section">
+                <h3 data-en="Our Team" data-hi="हमारी टीम">Our Team</h3>
+                <p data-en="A multidisciplinary team of healthcare professionals, technologists, educators, and social impact experts."
+                    data-hi="स्वास्थ्य पेशेवरों, प्रौद्योगिकीविदों, शिक्षकों और सामाजिक प्रभाव विशेषज्ञों की एक बहु-विषयक टीम।">
+                    A multidisciplinary team of healthcare professionals, technologists, educators, and social impact
+                    experts.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 5L35 15V25L20 35L5 25V15L20 5Z" fill="#0EA5E9" />
+                            <path
+                                d="M20 15C17.2386 15 15 17.2386 15 20C15 22.7614 17.2386 25 20 25C22.7614 25 25 22.7614 25 20C25 17.2386 22.7614 15 20 15Z"
+                                fill="white" />
+                        </svg>
+                        <span>Digital Health Literacy Toolkit</span>
+                    </div>
+                    <p data-en="Empowering every Indian with the digital skills needed for equitable healthcare access."
+                        data-hi="प्रत्येक भारतीय को समान स्वास्थ्य देखभाल पहुंच के लिए आवश्यक डिजिटल कौशल से सशक्त बनाना।">
+                        Empowering every Indian with the digital skills needed for equitable healthcare access.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-hi="त्वरित लिंक">Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" data-en="Home" data-hi="होम">Home</a></li>
+                        <li><a href="#problem" data-en="The Problem" data-hi="समस्या">The Problem</a></li>
+                        <li><a href="#solution" data-en="Solution" data-hi="समाधान">Solution</a></li>
+                        <li><a href="#tools" data-en="Tools" data-hi="उपकरण">Tools</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Resources" data-hi="संसाधन">Resources</h4>
+                    <ul>
+                        <li><a href="#learning" data-en="Learning Modules" data-hi="शिक्षण मॉड्यूल">Learning Modules</a>
+                        </li>
+                        <li><a href="#impact" data-en="Impact" data-hi="प्रभाव">Impact</a></li>
+                        <li><a href="https://abdm.gov.in" target="_blank">ABDM</a></li>
+                        <li><a href="https://www.who.int" target="_blank">WHO Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Connect" data-hi="जुड़ें">Connect</h4>
+                    <ul>
+                        <li><a href="#contact" data-en="Contact Us" data-hi="संपर्क करें">Contact Us</a></li>
+                        <li><a href="#" data-en="Privacy Policy" data-hi="गोपनीयता नीति">Privacy Policy</a></li>
+                        <li><a href="#" data-en="Terms of Service" data-hi="सेवा की शर्तें">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Digital Health Literacy Toolkit. <span data-en="All rights reserved."
+                        data-hi="सर्वाधिकार सुरक्षित।">All rights reserved.</span> | <span
+                        data-en="A Health Hackathon 2026 Project" data-hi="हेल्थ हैकाथॉन 2026 प्रोजेक्ट">A Health
+                        Hackathon 2026 Project</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Assessment Modal -->
+    <div id="assessmentModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAssessment()">&times;</span>
+            <h2 data-en="Digital Health Literacy Assessment" data-hi="डिजिटल स्वास्थ्य साक्षरता मूल्यांकन">Digital
+                Health Literacy Assessment</h2>
+            <div id="assessmentContent"></div>
+        </div>
+    </div>
+
+    <!-- Symptom Checker Modal -->
+    <div id="symptomModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSymptomChecker()">&times;</span>
+            <h2 data-en="Health Awareness Checker" data-hi="स्वास्थ्य जागरूकता जाँचकर्ता">Health Awareness Checker</h2>
+            <div class="modal-disclaimer">
+                ⚠️ <span
+                    data-en="This tool is for educational purposes only. It does not provide medical diagnosis. Always consult a qualified healthcare professional for medical advice."
+                    data-hi="यह उपकरण केवल शैक्षिक उद्देश्यों के लिए है। यह चिकित्सा निदान प्रदान नहीं करता है। चिकित्सा सलाह के लिए हमेशा एक योग्य स्वास्थ्य पेशेवर से परामर्श करें।">
+                    This tool is for educational purposes only. It does not provide medical diagnosis. Always consult a
+                    qualified healthcare professional for medical advice.
+                </span>
+            </div>
+            <div id="symptomContent"></div>
+        </div>
+    </div>
+
+    <!-- Progress Tracker Modal -->
+    <div id="progressModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeProgressTracker()">&times;</span>
+            <h2 data-en="Your Learning Progress" data-hi="आपकी सीखने की प्रगति">Your Learning Progress</h2>
+            <div id="progressContent"></div>
+        </div>
+    </div>
+
+    <!-- AI Chat Modal -->
+    <div id="aiChatModal" class="modal ai-modal">
+        <div class="modal-content chat-modal-content">
+            <span class="close" onclick="closeAIChat()">&times;</span>
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">🤖</div>
+                    <div>
+                        <h3 data-en="Health Chat Assistant" data-hi="स्वास्थ्य चैट सहायक">Health Chat Assistant</h3>
+                        <span class="chat-status" data-en="Online • Ready to help"
+                            data-hi="ऑनलाइन • मदद के लिए तैयार">Online • Ready to help</span>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <div class="chat-message bot-message">
+                    <div class="message-content">
+                        <p data-en="Hello! I'm your Health Literacy Assistant. I can help you understand health terms, symptoms, and guide you on preventive care. What would you like to know?"
+                            data-hi="नमस्ते! मैं आपका स्वास्थ्य साक्षरता सहायक हूं। मैं आपको स्वास्थ्य शब्दों, लक्षणों को समझने में मदद कर सकता हूं और निवारक देखभाल पर मार्गदर्शन कर सकता हूं। आप क्या जानना चाहेंगे?">
+                            Hello! I'm your Health Literacy Assistant. I can help you understand health terms, symptoms,
+                            and guide you on preventive care. What would you like to know?
+                        </p>
+                    </div>
+                </div>
+                <div class="quick-questions">
+                    <button class="quick-q-btn" onclick="askQuickQuestion('What is blood pressure?')">What is blood
+                        pressure?</button>
+                    <button class="quick-q-btn" onclick="askQuickQuestion('Fever for 3 days')">Fever for 3 days</button>
+                    <button class="quick-q-btn" onclick="askQuickQuestion('Which doctor for skin allergy?')">Which
+                        doctor for skin allergy?</button>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="Type your health question..."
+                    data-en-placeholder="Type your health question..."
+                    data-hi-placeholder="अपना स्वास्थ्य प्रश्न टाइप करें...">
+                <button class="chat-send-btn" onclick="sendChatMessage()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Symptom Guidance Modal -->
+    <div id="symptomGuidanceModal" class="modal ai-modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSymptomGuidance()">&times;</span>
+            <h2 data-en="Smart Symptom Guidance" data-hi="स्मार्ट लक्षण मार्गदर्शन">Smart Symptom Guidance</h2>
+            <div class="modal-disclaimer">
+                ⚠️ <span data-en="Educational guidance only - not a medical diagnosis"
+                    data-hi="केवल शैक्षिक मार्गदर्शन - चिकित्सा निदान नहीं">Educational guidance only - not a medical
+                    diagnosis</span>
+            </div>
+            <div id="symptomGuidanceContent"></div>
+        </div>
+    </div>
+
+    <!-- Prescription Explainer Modal -->
+    <div id="prescriptionExplainerModal" class="modal ai-modal">
+        <div class="modal-content">
+            <span class="close" onclick="closePrescriptionExplainer()">&times;</span>
+            <h2 data-en="Prescription Explainer" data-hi="प्रिस्क्रिप्शन व्याख्याकार">Prescription Explainer</h2>
+            <div class="modal-disclaimer">
+                ⚠️ <span data-en="General information only - always follow your doctor's prescription"
+                    data-hi="केवल सामान्य जानकारी - हमेशा अपने डॉक्टर के नुस्खे का पालन करें">General information only -
+                    always follow your doctor's prescription</span>
+            </div>
+            <div id="prescriptionExplainerContent">
+                <div class="search-input-group">
+                    <input type="text" id="medicineSearch" placeholder="Enter medicine name (e.g., Paracetamol)"
+                        data-en-placeholder="Enter medicine name (e.g., Paracetamol)"
+                        data-hi-placeholder="दवा का नाम दर्ज करें (जैसे, पैरासिटामोल)">
+                    <button class="btn btn-primary" onclick="explainMedicine()" data-en="Explain"
+                        data-hi="समझाएं">Explain</button>
+                </div>
+                <div id="medicineExplanation"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Medical Term Translator Modal -->
+    <div id="medicalTermModal" class="modal ai-modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeMedicalTermTranslator()">&times;</span>
+            <h2 data-en="Medical Term Translator" data-hi="चिकित्सा शब्द अनुवादक">Medical Term Translator</h2>
+            <div id="medicalTermContent">
+                <div class="search-input-group">
+                    <input type="text" id="termSearch" placeholder="Enter medical term (e.g., Hypertension)"
+                        data-en-placeholder="Enter medical term (e.g., Hypertension)"
+                        data-hi-placeholder="चिकित्सा शब्द दर्ज करें (जैसे, हाइपरटेंशन)">
+                    <button class="btn btn-primary" onclick="translateTerm()" data-en="Translate"
+                        data-hi="अनुवाद करें">Translate</button>
+                </div>
+                <div id="termTranslation"></div>
+                <div class="popular-terms">
+                    <h4 data-en="Popular Terms:" data-hi="लोकप्रिय शब्द:">Popular Terms:</h4>
+                    <div class="term-chips">
+                        <button class="term-chip" onclick="translateSpecificTerm('hypertension')">Hypertension</button>
+                        <button class="term-chip" onclick="translateSpecificTerm('diabetes')">Diabetes</button>
+                        <button class="term-chip" onclick="translateSpecificTerm('anemia')">Anemia</button>
+                        <button class="term-chip" onclick="translateSpecificTerm('gastritis')">Gastritis</button>
+                        <button class="term-chip" onclick="translateSpecificTerm('arthritis')">Arthritis</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Health Tips Modal -->
+    <div id="healthTipsModal" class="modal ai-modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeHealthTips()">&times;</span>
+            <h2 data-en="Daily Health Tips" data-hi="दैनिक स्वास्थ्य युक्तियाँ">Daily Health Tips</h2>
+            <div id="healthTipsContent"></div>
+        </div>
+    </div>
+
+    <!-- Doctor Recommendation Modal -->
+    <div id="doctorRecommendationModal" class="modal ai-modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeDoctorRecommendation()">&times;</span>
+            <h2 data-en="Which Doctor to Consult" data-hi="किस डॉक्टर से परामर्श लें">Which Doctor to Consult</h2>
+            <div id="doctorRecommendationContent">
+                <div class="concern-input-group">
+                    <label data-en="Describe your health concern:"
+                        data-hi="अपनी स्वास्थ्य चिंता का वर्णन करें:">Describe your health concern:</label>
+                    <textarea id="concernInput" rows="4"
+                        placeholder="E.g., persistent headache, skin rash, joint pain..."
+                        data-en-placeholder="E.g., persistent headache, skin rash, joint pain..."
+                        data-hi-placeholder="उदा., लगातार सिरदर्द, त्वचा पर चकत्ते, जोड़ों का दर्द..."></textarea>
+                    <button class="btn btn-primary" onclick="recommendDoctor()" data-en="Get Recommendation"
+                        data-hi="सिफारिश प्राप्त करें">Get Recommendation</button>
+                </div>
+                <div id="doctorRecommendationResult"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
